@@ -1,0 +1,9 @@
+node_modules/
+dist/
+build/
+*.db
+.env
+.env.local
+.DS_Store
+.vite/
+*.log
